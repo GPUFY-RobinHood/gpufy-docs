@@ -1,0 +1,334 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "GPUfy public read API subset",
+    "version": "1.0.0",
+    "description": "Curated endpoint index; not a full response schema."
+  },
+  "servers": [
+    {
+      "url": "https://gpufy.xyz/api/v1"
+    }
+  ],
+  "paths": {
+    "/public/stats": {
+      "get": {
+        "summary": "Protocol counts and chain configuration",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/gpus": {
+      "get": {
+        "summary": "Currently verified nodes; GPU filters and pagination",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/gpus/{id}": {
+      "get": {
+        "summary": "GPU by database id or nodeId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/gpus/{id}/reputation": {
+      "get": {
+        "summary": "Current score, explanation and history",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/gpus/{id}/attestations": {
+      "get": {
+        "summary": "Paginated attestation history",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/providers": {
+      "get": {
+        "summary": "Provider list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/providers/{address}": {
+      "get": {
+        "summary": "Provider GPU/reputation aggregate",
+        "parameters": [
+          {
+            "name": "address",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/leaderboard": {
+      "get": {
+        "summary": "Reputation ranking",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/verifiers": {
+      "get": {
+        "summary": "Verifier records",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/verify/{gpuId}": {
+      "get": {
+        "summary": "API-assembled GPU trust view",
+        "parameters": [
+          {
+            "name": "gpuId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/passport/{tokenId}": {
+      "get": {
+        "summary": "Passport metadata and current status",
+        "parameters": [
+          {
+            "name": "tokenId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/assurance": {
+      "get": {
+        "summary": "Assurance descriptions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/public/compatibility": {
+      "get": {
+        "summary": "Supported backends and calibrated profiles",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/attestations": {
+      "get": {
+        "summary": "Attestation list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/attestations/{id}": {
+      "get": {
+        "summary": "Attestation report and canonical bytes when available",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/attestations/{id}/verify": {
+      "get": {
+        "summary": "Attestation validity and report checks",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    },
+    "/verification/{id}": {
+      "get": {
+        "summary": "Challenge/attempt status",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful endpoint response; consult SDK types and live API for response fields"
+          },
+          "4XX": {
+            "description": "Request error"
+          }
+        }
+      }
+    }
+  }
+}
