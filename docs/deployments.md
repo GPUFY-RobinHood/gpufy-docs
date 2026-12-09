@@ -13,6 +13,13 @@ The deployment manifest is [deployments/4663.json](../deployments/4663.json). At
 
 Compiler/source comparison evidence is bundled with the contracts repository. Explorer source verification is not claimed. Contract deployment does not remove experimental or unaudited status and does not imply a Robinhood partnership.
 
-No active mainnet token, reward distributor, mining or claim service is represented by this public package. Do not infer a financial deployment from testnet-era names or documentation.
+## GPUFY token and rewards
+
+| Contract | Robinhood Chain mainnet address |
+|---|---|
+| GPUFY token ($GPUFY, launched through Pons) | [`0x1199daea307072b5c374331a9ab642ddb4a432fb`](https://robinhoodchain.blockscout.com/address/0x1199daea307072b5c374331a9ab642ddb4a432fb) |
+| GPUFY Reward Distributor | [`0x84946E61bA47eB5789d929804fe370bcf0A9983e`](https://robinhoodchain.blockscout.com/address/0x84946E61bA47eB5789d929804fe370bcf0A9983e) |
+
+The distributor has received 10,000,000 GPUFY in cumulative on-chain funding. Its current balance, allocated rewards and any pending treasury withdrawal are live values at `https://gpufy.xyz/api/v1/mining/pool`; reward program parameters are at `https://gpufy.xyz/api/v1/compute/rewards`. Compute mining and reward earning are live; public reward claims open only after on-chain activation, with current status at [gpufy.xyz/mining](https://gpufy.xyz/mining). These financial contracts are operated by the GPUfy service and are not part of this documentation package. The legacy `/api/v1/mining/config` virtual-profile configuration is deprecated and disabled; its values are not current reward economics.
 
 [Documentation index](../README.md) · [Website](https://gpufy.xyz)
