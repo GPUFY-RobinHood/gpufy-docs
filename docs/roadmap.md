@@ -10,6 +10,6 @@ Independent security review; broader physical GPU/platform testing and calibrate
 
 ## Outside this release
 
-Hardware-root-of-trust attestation, decentralized compute rental and active financial rewards are not delivered by this package. Future financial modules require separate security, operational and release decisions. No dates, token launches, partnerships or guarantees are promised.
+Hardware-root-of-trust attestation and decentralized compute rental are not delivered by this package. Compute mining and GPUFY reward earning run on Robinhood Chain Mainnet through the GPUfy service; public reward claims open only after on-chain activation. Further financial modules require separate security, operational and release decisions. No dates, token launches, partnerships or guarantees are promised.
 
 [Documentation index](../README.md) · [Website](https://gpufy.xyz)
